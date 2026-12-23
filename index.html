@@ -3,11 +3,130 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Albert Kuo's mechanical engineering portfolio: mechanical design, structural analysis, propulsion, prototyping, and hands-on engineering.">
+  <meta name="description" content="Albert Kuo's mechanical engineering portfolio at Georgia Tech.">
   <meta name="theme-color" content="#111315">
   <title>Albert Kuo | Mechanical Engineering Portfolio</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+
+  <!-- Layout updates for the new hero, About Me, and Skills sections.
+       These rules intentionally live here so you can update the layout
+       without having to replace your existing stylesheet. -->
+  <style>
+    .hero-photo {
+      position: relative;
+      min-height: min(760px, 82vh);
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+      background:
+        linear-gradient(90deg, rgba(10,12,14,.82) 0%, rgba(10,12,14,.48) 55%, rgba(10,12,14,.18) 100%),
+        linear-gradient(0deg, rgba(10,12,14,.72) 0%, transparent 65%),
+        url("assets/hero.jpg") center 45% / cover no-repeat,
+        #202326;
+    }
+    .hero-photo::after {
+      content: "";
+      position: absolute;
+      inset: 18px;
+      border: 1px solid rgba(255,255,255,.16);
+      pointer-events: none;
+    }
+    .hero-photo .hero-copy {
+      position: relative;
+      z-index: 1;
+      width: min(1100px, 100%);
+      padding: clamp(110px, 18vh, 190px) 0 100px;
+    }
+    .hero-photo h1 {
+      margin: 0 0 16px;
+      font-size: clamp(3.4rem, 9vw, 7.6rem);
+      line-height: .95;
+      letter-spacing: -.065em;
+    }
+    .hero-subtitle {
+      max-width: 760px;
+      margin: 0;
+      color: #e7e7e2;
+      font-size: clamp(1rem, 2vw, 1.35rem);
+      letter-spacing: .015em;
+    }
+    .about-section-new {
+      display: grid;
+      grid-template-columns: minmax(220px, .75fr) minmax(0, 1.6fr);
+      gap: clamp(36px, 7vw, 100px);
+      align-items: start;
+      padding-top: clamp(75px, 10vw, 130px);
+      padding-bottom: clamp(75px, 10vw, 130px);
+    }
+    .about-profile {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 22px;
+    }
+    .about-headshot {
+      width: clamp(170px, 20vw, 245px);
+      aspect-ratio: 1;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,.2);
+      background: #25292c;
+    }
+    .about-linkedin {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: inherit;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(255,255,255,.35);
+      padding-bottom: 7px;
+      transition: color .2s ease, border-color .2s ease;
+    }
+    .about-linkedin:hover {
+      color: var(--accent, #d97842);
+      border-color: var(--accent, #d97842);
+    }
+    .about-writing h2 {
+      margin-top: 0;
+      margin-bottom: 24px;
+    }
+    .about-writing p {
+      max-width: 760px;
+      line-height: 1.85;
+    }
+    .skills-section-new {
+      padding-top: clamp(75px, 10vw, 120px);
+      padding-bottom: clamp(75px, 10vw, 120px);
+    }
+    .skills-grid-new {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 48px;
+      margin-top: 44px;
+      border-top: 1px solid rgba(255,255,255,.16);
+    }
+    .skill-item-new {
+      padding: 26px 0 30px;
+      border-bottom: 1px solid rgba(255,255,255,.16);
+    }
+    .skill-item-new h3 {
+      margin: 0 0 12px;
+      font-size: 1.05rem;
+    }
+    .skill-item-new p {
+      margin: 0;
+      color: var(--muted, #a0a3a4);
+      line-height: 1.8;
+    }
+    @media (max-width: 700px) {
+      .hero-photo { min-height: 690px; background-position: 58% center; }
+      .hero-photo .hero-copy { padding: 100px 0 78px; }
+      .about-section-new { grid-template-columns: 1fr; gap: 38px; }
+      .about-profile { align-items: center; text-align: center; }
+      .skills-grid-new { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -15,9 +134,9 @@
   <header class="site-header">
     <a class="wordmark" href="#home" aria-label="Albert Kuo home">AK<span>.</span></a>
     <nav class="main-nav" aria-label="Main navigation">
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
       <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
     </nav>
     <a class="header-cta" href="assets/resume.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span></a>
@@ -27,46 +146,34 @@
   </header>
 
   <main id="main">
-    <section class="hero section-shell" id="home">
+    <!-- HERO: upload your chosen background image as assets/hero.jpg -->
+    <section class="hero-photo section-shell" id="home">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> MECHANICAL ENGINEERING PORTFOLIO</p>
-        <h1>Turning engineering<br>ideas into <span class="accent-text">hardware.</span></h1>
-        <p class="hero-summary">
-          I'm Albert Kuo, a mechanical engineering student at Georgia Tech interested in
-          mechanical design, structural analysis, propulsion, and hands-on development.
-        </p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
-          <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-      <div class="hero-visual">
-        <div class="visual-frame">
-          <div class="frame-topline"><span>ENGINEERING / 001</span><span>DESIGN · ANALYSIS · TEST</span></div>
-          <div class="hero-image-placeholder">
-            <span class="placeholder-cross cross-one">+</span>
-            <span class="placeholder-label">FEATURED ENGINEERING WORK</span>
-            <span class="placeholder-title">DESIGN<br>BUILD<br>VALIDATE<span class="accent-text">.</span></span>
-            <span class="placeholder-caption">Replace with a strong project photograph or CAD render</span>
-            <span class="placeholder-cross cross-two">+</span>
-          </div>
-          <div class="frame-bottomline"><span>GT / ME</span><span>ATLANTA, GA</span></div>
-        </div>
-        <div class="hero-index">01 <span>/</span> 04</div>
-      </div>
-      <div class="hero-bottom">
-        <span>SCROLL TO EXPLORE</span>
-        <span class="scroll-line"></span>
-        <span>PORTFOLIO · 2026—27</span>
+        <p class="eyebrow"><span class="status-dot"></span> ENGINEERING PORTFOLIO</p>
+        <h1>Albert Kuo</h1>
+        <p class="hero-subtitle">Undergraduate Mechanical Engineering | Georgia Institute of Technology</p>
       </div>
     </section>
 
-    <section class="intro-strip">
-      <div class="section-shell intro-grid">
-        <p class="eyebrow">01 / APPROACH</p>
-        <p class="intro-statement">
-          I enjoy working across the engineering process — from defining a problem and
-          developing a design to analyzing, building, and testing a physical solution.
+    <!-- ABOUT ME: upload your headshot as assets/headshot.jpg -->
+    <section class="about-section-new section-shell" id="about">
+      <div class="about-profile">
+        <img class="about-headshot" src="assets/headshot.jpg" alt="Headshot of Albert Kuo">
+        <a class="about-linkedin" href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank" rel="noopener">
+          <span>LinkedIn</span><span aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <div class="about-writing">
+        <p class="eyebrow">01 / ABOUT ME</p>
+        <h2>A little about <span class="muted-text">me.</span></h2>
+        <p>
+          Write your introduction here. You can talk about what drew you to mechanical
+          engineering, the kinds of problems you enjoy solving, and what you hope to
+          work on next.
+        </p>
+        <p>
+          Keep this personal and concise. Focus on your approach to engineering and
+          the experiences that shaped your interests, rather than repeating your resume.
         </p>
       </div>
     </section>
@@ -152,64 +259,32 @@
       <p class="section-footnote">More work and technical documentation can be added as projects develop.</p>
     </section>
 
-    <section class="experience-section" id="experience">
-      <div class="section-shell">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">03 / EXPERIENCE</p>
-            <h2>Where I've <span class="muted-text">contributed.</span></h2>
-          </div>
-          <p class="section-note">Selected engineering, research, and team experiences.</p>
+    <!-- SKILLS replaces the former About section; experience section removed. -->
+    <section class="skills-section-new section-shell" id="skills">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">04 / TECHNICAL SKILLS</p>
+          <h2>Tools of the <span class="muted-text">trade.</span></h2>
         </div>
-        <div class="experience-list">
-          <article class="experience-row">
-            <span class="experience-date">2026</span>
-            <div><h3>Memorial Sloan Kettering Cancer Center</h3><p>Mechanical Engineering Intern · SRS quality assurance, CAD, manufacturing drawings, and optimization.</p></div>
-            <span class="experience-type">INDUSTRY</span>
-          </article>
-          <article class="experience-row">
-            <span class="experience-date">2025—</span>
-            <div><h3>Georgia Tech Research Institute</h3><p>Research Assistant · Mechanical design, prototyping, sensing, and experimental development.</p></div>
-            <span class="experience-type">RESEARCH</span>
-          </article>
-          <article class="experience-row">
-            <span class="experience-date">2026—</span>
-            <div><h3>Ramblin' Rocket Club</h3><p>Responsible Engineer · Fin design and structural analysis; test stand and fluid systems.</p></div>
-            <span class="experience-type">ENGINEERING TEAM</span>
-          </article>
-          <article class="experience-row">
-            <span class="experience-date">2026—</span>
-            <div><h3>Georgia Tech Supersonics</h3><p>Propulsion team · Small gas-turbine nozzle design and analysis.</p></div>
-            <span class="experience-type">ENGINEERING TEAM</span>
-          </article>
-        </div>
+        <p class="section-note">Software, methods, and hardware used across my engineering work.</p>
       </div>
-    </section>
 
-    <section class="about-section section-shell" id="about">
-      <div class="about-left">
-        <p class="eyebrow">04 / ABOUT</p>
-        <h2>Curious about how things work. Driven to make them <span class="accent-text">work better.</span></h2>
-      </div>
-      <div class="about-right">
-        <p class="about-copy">
-          I'm studying Mechanical Engineering at the Georgia Institute of Technology.
-          I'm particularly interested in the intersection of mechanical hardware,
-          design, and experimental engineering.
-        </p>
-        <p class="about-copy">
-          I value hands-on problem solving: understanding the physics, translating
-          requirements into a design, building a prototype, and using test results
-          to make the next iteration better.
-        </p>
-        <div class="skills-block">
-          <p class="eyebrow">TOOLS & TECHNICAL SKILLS</p>
-          <div class="skill-groups">
-            <div><span>DESIGN</span><p>SolidWorks · Fusion 360 · CATIA · KiCad</p></div>
-            <div><span>ANALYSIS</span><p>ANSYS · MATLAB · Simulink</p></div>
-            <div><span>PROGRAMMING</span><p>Python · C/C++ · MATLAB</p></div>
-            <div><span>HARDWARE</span><p>Arduino · Instrumentation · Prototyping</p></div>
-          </div>
+      <div class="skills-grid-new">
+        <div class="skill-item-new">
+          <h3>Mechanical Design & CAD</h3>
+          <p>SolidWorks · Fusion 360 · CATIA · KiCad · GD&T · DFM</p>
+        </div>
+        <div class="skill-item-new">
+          <h3>Simulation & Analysis</h3>
+          <p>ANSYS · MATLAB · Simulink · Finite Element Analysis · Composite Laminate Theory</p>
+        </div>
+        <div class="skill-item-new">
+          <h3>Programming & Data</h3>
+          <p>Python · C/C++ · MATLAB · Data analysis · Optimization</p>
+        </div>
+        <div class="skill-item-new">
+          <h3>Prototyping & Hardware</h3>
+          <p>Arduino · Instrumentation · Embedded sensing · 3D printing · Experimental testing</p>
         </div>
       </div>
     </section>
@@ -220,7 +295,6 @@
         <h2>Let's build<br>something <span class="accent-text">meaningful.</span></h2>
         <p class="contact-copy">Interested in engineering, design, or collaboration? I'd be glad to connect.</p>
         <div class="contact-links">
-          <!-- Replace the placeholder email and profile URLs below with your own. -->
           <a href="mailto:YOUR.EMAIL@GATECH.EDU">Email <span>↗</span></a>
           <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
           <a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noopener">GitHub <span>↗</span></a>
