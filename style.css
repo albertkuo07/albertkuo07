@@ -92,7 +92,7 @@ button { font: inherit; }
 
 .projects-section { padding-top: 112px; padding-bottom: 115px; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 35px; margin-bottom: 43px; }
-.section-heading .eyebrow { margin-bottom: 13px; }
+.section-heading .eyebrow { margin-bottom: 24px; }
 .section-heading h2, .about-left h2 { font: 700 clamp(36px, 4.4vw, 54px)/1.1 var(--display); letter-spacing: -.055em; margin: 0; }
 .muted-text { color: #788184; }
 .section-note { color: var(--muted); font-size: 13px; max-width: 260px; margin: 0 0 4px; }
