@@ -1,32 +1,36 @@
-# Albert Kuo — Engineering Portfolio
+# Albert Kuo | Engineering Portfolio
 
-A free, static portfolio website designed for GitHub Pages.
+Welcome to my engineering portfolio! I'm a second-year Mechanical Engineering student at the **Georgia Institute of Technology** interested in aerospace propulsion, structural analysis, and hands-on mechanical design.
 
-## Files
-- `index.html` — homepage content and structure
-- `style.css` — visual design and responsive layout
-- `script.js` — mobile navigation and dynamic footer year
-- `projects/` — create one folder per project case study
-- `assets/` — store your resume and shared images
+This repository contains the source code and assets for my personal engineering portfolio, showcasing selected projects, technical experience, and engineering interests.
 
-## Publish with GitHub Pages
-1. Upload the contents of this folder to the root of your `USERNAME.github.io` repository.
-2. In GitHub, open **Settings → Pages**.
-3. Set source to **Deploy from a branch**, branch to **main**, folder to **/(root)**.
-4. Save and wait for deployment.
-5. Visit `https://USERNAME.github.io`.
+## Featured Projects
 
-## Before publishing
-Search the files for:
-- `YOUR.EMAIL@GATECH.EDU`
-- `YOUR-LINKEDIN`
-- `YOUR-GITHUB-USERNAME`
+- **Rocket Fin Design & Structural Analysis** – Composite fin design, aerodynamic loading, FEA, and Classical Laminate Theory for a 10K hybrid rocket.
+- **Hybrid Rocket Test Stand** – Test stand development, fluid systems, injector testing, and instrumentation.
+- **Machine Learning & Optimized QA Phantom** – Optimization Techniques and Iterative Design.
+- **Wearable Medical Device** – Mechanical design, prototyping, and embedded hardware integration.
 
-Replace those placeholders with your actual contact details.
+## Technical Skills
 
-Add your resume at `assets/resume.pdf`.
+**CAD & Design:** SolidWorks, Fusion 360, CATIA, KiCAD
 
-Replace the styled image placeholders in the homepage with your own project photos or CAD/FEA visuals. See the next-step instructions in the ChatGPT conversation.
+**Simulation & Analysis:** ANSYS FEA, ANSYS CFD, MATLAB, Simulink, Open Rocket
 
-## Add a project page
-Create a folder such as `projects/rocket-fin/` and add an `index.html` file. Link to it from the homepage. Use relative links carefully: the homepage links currently point to the planned folder names.
+**Programming & Hardware:** Python, C/C++, Arduino, Java, JavaScript, HTML, CSS
+
+## Website
+
+Visit my portfolio: https://albertkuo07.github.io/albertkuo07/#home
+
+## Repository Structure
+
+- `index.html` – Main portfolio webpage
+- `style.css` – Website styling
+- `script.js` – Interactive functionality
+- `assets/` – Images, resume, and other website assets
+- `projects/` – Individual project pages and supporting materials
+
+---
+
+© 2026 Albert Kuo
