@@ -9,15 +9,16 @@ This repository contains the source code and assets for my personal engineering 
 - **Rocket Fin Design & Structural Analysis** – Composite fin design, aerodynamic loading, FEA, and Classical Laminate Theory for a 10K hybrid rocket.
 - **Hybrid Rocket Test Stand** – Test stand development, fluid systems, injector testing, and instrumentation.
 - **Machine Learning & Optimized QA Phantom** – Optimization Techniques and Iterative Design.
-- **Wearable Medical Device** – Mechanical design, prototyping, and embedded hardware integration.
+- **Ubiquitous Subscale Mammography Medical Device** – Mechanical design, prototyping, and embedded hardware integration.
+- **Autonomous Collaborative Robot** - Collaboration, Arduino, iterative testing and fabrication. 
 
 ## Technical Skills
 
-**CAD & Design:** SolidWorks, Fusion 360, CATIA, KiCAD
+**CAD & Design:** SolidWorks, Fusion 360, CATIA V5, KiCAD
 
-**Simulation & Analysis:** ANSYS FEA, ANSYS CFD, MATLAB, Simulink, Open Rocket
+**Simulation & Analysis:** ANSYS FEA, ANSYS CFD, Simulink, Open Rocket
 
-**Programming & Hardware:** Python, C/C++, Arduino, Java, JavaScript, HTML, CSS
+**Programming & Hardware:** Python, C/C++, Arduino, Java, JavaScript, HTML, CSS, MATLAB
 
 ## Website
 
