@@ -63,7 +63,7 @@
       gap: 22px;
     }
     .about-headshot {
-      transform: scale(1.15);
+  transform: scale(1.15);
       width: clamp(170px, 20vw, 245px);
       aspect-ratio: 1;
       object-fit: cover;
@@ -118,58 +118,14 @@
       line-height: 1.8;
     }
 
-    /* Project cover images and corner overlays */
-    .project-image {
-      position: relative;
-      display: block;
-      overflow: hidden;
-      isolation: isolate;
-    }
-    .project-cover-image {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      z-index: 0;
-      transition: transform .35s ease;
-    }
-    .project-image:hover .project-cover-image {
-      transform: scale(1.04);
-    }
-    .project-image .image-tag {
-      position: absolute;
-      left: 18px;
-      bottom: 18px;
-      top: auto;
-      right: auto;
-      z-index: 2;
-      max-width: calc(100% - 78px);
-      color: #111315;
-      background: rgba(255,255,255,.92);
-      border: 1px solid rgba(17,19,21,.16);
-      text-shadow: none;
-    }
-    .project-image .image-arrow {
-      position: absolute;
-      right: 18px;
-      bottom: 18px;
-      top: auto;
-      left: auto;
-      z-index: 2;
-      color: #111315;
-      background: rgba(255,255,255,.92);
-      border: 1px solid rgba(17,19,21,.16);
-      text-shadow: none;
-    }
+    /* Keep project cards in a two-column grid, with the featured project spanning the row. */
     .project-grid {
+      display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 42px 28px;
     }
     .project-card-featured {
       grid-column: 1 / -1;
-    }
-    .contact-links {
-      margin-top: 34px;
     }
     @media (max-width: 700px) {
       .project-grid {
@@ -178,15 +134,8 @@
       .project-card-featured {
         grid-column: auto;
       }
-      .project-image .image-tag {
-        left: 12px;
-        bottom: 12px;
-        max-width: calc(100% - 62px);
-      }
-      .project-image .image-arrow {
-        right: 12px;
-        bottom: 12px;
-      }
+    }
+    @media (max-width: 700px) {
       .hero-photo { min-height: 690px; background-position: 58% center; }
       .hero-photo .hero-copy { padding: 100px 0 78px; }
       .about-section-new { grid-template-columns: 1fr; gap: 38px; }
@@ -235,12 +184,12 @@
         </div>
         <p>
           My name is Albert Kuo, and I am a second-year undergraduate mechanical engineering student at the Georgia Institute of Technology from Long Island, New York.
-          I am particularly interested in aerospace propulsion, structural analysis, and the development of mechanical systems.
-          As a member of Ramblin' Competition Rocketry (RCR), I work on the propulsion and structures subteams to develop a 10K hybrid rocket for the 2027 International Rocket Engineering Competition (IREC).
+          I am particularly interested in aerospace propulsion, structural analysis, and the development of mechanical systems. 
+          As a member of Ramblin' Competition Rocketry (RCR), I work on the propulsion and structures subteams to develop a 10K hybrid rocket for the 2027 International Rocket Engineering Competition (IREC). 
           I currently serve as co-responsible engineer for both test stand fluid systems and fin geometry and structural analysis, where I gain hands-on experience in CAD, finite element analysis, manufacturing, and iterative testing.
         </p>
         <p>
-          Outside of engineering, I practice and perform Chinese yoyo (diabolo) throughout Atlanta, Georgia.
+          Outside of engineering, I practice and perform Chinese yoyo (diabolo) throughout Atlanta, Georgia. 
           Through these performances, I hope to share and promote awareness of Taiwanese culture.
         </p>
       </div>
@@ -256,8 +205,8 @@
       <div class="project-grid">
         <article class="project-card project-card-featured">
           <a class="project-image image-rocket" href="projects/rocket-fin/" aria-label="View composite rocket fin project">
-            <img class="project-cover-image" src="assets/FinFEAV1 - Total Deformation.png" alt="Composite rocket fin CAD render or manufacturing photo">
             <span class="image-tag">01 — Ramblin' Competition Rocketry Fin Structural Analysis</span>
+            <span class="image-placeholder-text">ADD FIN CAD RENDER<br>OR MANUFACTURING PHOTO</span>
             <span class="image-arrow" aria-hidden="true">↗</span>
           </a>
           <div class="project-info">
@@ -273,8 +222,8 @@
 
         <article class="project-card">
           <a class="project-image image-teststand" href="projects/hybrid-test-stand/" aria-label="View hybrid rocket test stand project">
-            <img class="project-cover-image" src="assets/image (5).png" alt="Hybrid rocket test stand photograph">
             <span class="image-tag">02 — Ramblin' Competition Rocketry Test Stand Development</span>
+            <span class="image-placeholder-text">ADD TEST STAND<br>PHOTOGRAPH</span>
             <span class="image-arrow" aria-hidden="true">↗</span>
           </a>
           <div class="project-info">
@@ -290,8 +239,8 @@
 
         <article class="project-card">
           <a class="project-image image-MSKCC" href="projects/MSKCC/" aria-label="View mechanical intern project">
-            <img class="project-cover-image" src="assets/Screenshot 2026-12-24 150948.png" alt="SRS quality assurance phantom CAD render or photograph">
             <span class="image-tag">03 — Memorial Sloan Kettering Cancer Center John Laughlin Mechanical Engineering Intern</span>
+            <span class="image-placeholder-text">ADD Cube CAD</span>
             <span class="image-arrow" aria-hidden="true">↗</span>
           </a>
           <div class="project-info">
@@ -299,7 +248,7 @@
               <h3><a href="projects/MSKCC/">Machine Learning & optimized QA phantom development</a></h3>
               <span class="project-year">June 2026 - August 2026</span>
             </div>
-            <p>Develop and fabricate optimized stereotactic radiosurgery (SRS) quality assurance phantoms to test linear accelerator accuracy.</p>
+            <p>Develop and fabricate optimized stereotactic radiosurgery (SRS) quality assurance phantoms to test linear accelerator accuracy. </p>
             <div class="tag-list"><span>MATLAB</span><span>Hill Climbing Optimization</span><span>Simulated Annealing Optimization</span><span>Polyjet 3D Printing</span></div>
             <a class="project-link" href="projects/MSKCC/">View further details <span>↗</span></a>
           </div>
@@ -307,13 +256,13 @@
 
         <article class="project-card">
           <a class="project-image image-medical" href="projects/medical-device/" aria-label="View medical device engineering project">
-            <img class="project-cover-image" src="assets/Screenshot 2026-12-24 151725.png" alt="Uncommon Sense Lab prototype photograph">
             <span class="image-tag">04 — Uncommon Sense Lab Research</span>
+            <span class="image-placeholder-text">ADD PROTOTYPE<br>OR CAD IMAGE</span>
             <span class="image-arrow" aria-hidden="true">↗</span>
           </a>
           <div class="project-info">
             <div class="project-title-line">
-              <h3><a href="projects/medical-device/">Ubiquitous subscale mammography detection device</a></h3>
+              <h3><a href="projects/medical-device/"> Ubiquitous subscale mammography detection device</a></h3>
               <span class="project-year">August 2025 - May 2026</span>
             </div>
             <p>Developed an accessible, early breast cancer detection mechanical device through iterative CAD, prototyping, embedded sensing, and experimental evaluation.</p>
@@ -321,10 +270,9 @@
             <a class="project-link" href="projects/medical-device/">View further details <span>↗</span></a>
           </div>
         </article>
-
         <article class="project-card">
           <a class="project-image image-2110" href="projects/me-2110/" aria-label="View ME 2110 autonomous robot project">
-            <img class="project-cover-image" src="assets/Screenshot 2026-12-24 151935.png" alt="ME 2110 autonomous robot project">
+            <img class="project-cover-image" src="assets/me-2110-robot.jpg" alt="ME 2110 autonomous robot project">
             <span class="image-tag">05 — ME 2110 Creative Decisions & Design</span>
             <span class="image-arrow" aria-hidden="true">↗</span>
           </a>
@@ -340,7 +288,7 @@
         </article>
       </div>
     </section>
-
+    
     <section class="skills-section-new section-shell" id="skills">
       <div class="section-heading">
         <div>
@@ -372,6 +320,7 @@
       <div class="section-shell contact-inner">
         <h2 class="eyebrow">4. Contacts</h2>
         <div class="contact-links">
+          <p></p> <br><br>
           <a href="mailto:albert.kuo07@gmail.com">Email <span>↗</span></a>
           <a href="https://www.linkedin.com/in/albert-kuo-984758373/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
           <a href="https://github.com/albertkuo07" target="_blank" rel="noopener">GitHub <span>↗</span></a>
