@@ -1,1 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Composite rocket fin design and structural analysis for a 10K hybrid rocket.">
+  <title>Rocket Fin Design | Albert Kuo</title>
 
+  <link rel="stylesheet" href="project-style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a href="../index.html" class="wordmark">AK<span>.</span></a>
+
+    <nav class="main-nav">
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#about">About</a>
+    </nav>
+
+    <a href="../index.html#contact" class="header-cta">
+      Contact <span>↗</span>
+    </a>
+  </header>
+
+
+  <main>
+    <section class="project-header section-shell">
+
+      <a href="../index.html#projects" class="project-back">
+        ← BACK TO PROJECTS
+      </a>
+
+      <p class="eyebrow">01 / STRUCTURES & ANALYSIS</p>
+
+      <h1>Composite Rocket Fin Design & Structural Analysis</h1>
+
+      <p class="project-description">
+        Structural design and analysis of a composite fin assembly
+        for a 10K hybrid rocket developed for the 2027 International
+        Rocket Engineering Competition.
+      </p>
+
+      <div class="project-meta">
+
+        <div class="meta-item">
+          <span>ORGANIZATION</span>
+          <p>Georgia Tech Ramblin' Rocket Club</p>
+        </div>
+
+        <div class="meta-item">
+          <span>ROLE</span>
+          <p>Responsible Engineer, Fin Design</p>
+        </div>
+
+        <div class="meta-item">
+          <span>PROJECT</span>
+          <p>2027 IREC 10K Hybrid Rocket</p>
+        </div>
+
+        <div class="meta-item">
+          <span>FOCUS</span>
+          <p>Structures / Composites / FEA</p>
+        </div>
+
+      </div>
+      
+      <figure class="project-hero-image">
+        <img
+          src="../assets/FinFEAV1 - Total Deformation.png"
+          alt="Rocket fin structural deformation analysis">
+      </figure>
+
+    </section>
+
+    <section class="project-section">
+      <div class="section-shell">
+
+        <div class="project-section-header">
+          <p class="eyebrow">01 / OVERVIEW</p>
+
+          <div>
+            <h2>Project Overview</h2>
+            <p>
+              Introduce the rocket, the purpose of the fin assembly,
+              and the engineering challenge you were responsible for.
+            </p>
+          </div>
+        </div>
+
+        <div class="project-content">
+          <p>
+            [Write about the 2027 IREC 10K hybrid rocket and your
+            responsibility for designing and evaluating its fin assembly.]
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="project-section">
+      <div class="section-shell">
+
+        <div class="project-section-header">
+          <p class="eyebrow">02 / DESIGN</p>
+
+          <div>
+            <h2>Design Requirements & Geometry</h2>
+            <p>
+              Establish the constraints that drove the fin geometry
+              and material selection.
+            </p>
+          </div>
+        </div>
+
+        <div class="project-content">
+
+          <p>
+            [Explain the aerodynamic and structural requirements,
+            including flutter resistance and landing survivability.]
+          </p>
+
+          <figure class="project-figure">
+            <img
+              src="../assets/REPLACE-WITH-FIN-CAD-IMAGE.png"
+              alt="Rocket fin CAD geometry">
+            <figcaption>Fin geometry and CAD design</figcaption>
+          </figure>
+
+          <h3>Key Design Parameters</h3>
+
+          <ul class="project-list">
+            <li>Root chord: [Insert dimension]</li>
+            <li>Tip chord: [Insert dimension]</li>
+            <li>Fin span: [Insert dimension]</li>
+            <li>Sweep angle: [Insert dimension]</li>
+            <li>Thickness: [Insert dimension]</li>
+          </ul>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="project-section">
+      <div class="section-shell">
+
+        <div class="project-section-header">
+          <p class="eyebrow">03 / MATERIALS</p>
+
+          <div>
+            <h2>Composite Material Selection</h2>
+            <p>
+              Explain the material architecture and how the composite
+              layup contributes to structural performance.
+            </p>
+          </div>
+        </div>
+
+        <div class="project-content">
+
+          <p>
+            [Describe the G10 fiberglass core and carbon-fiber
+            reinforcement, including the eight-ply stacking sequence.]
+          </p>
+
+          <figure class="project-figure">
+            <img
+              src="../assets/REPLACE-WITH-LAYUP-IMAGE.png"
+              alt="Composite fin layup">
+            <figcaption>Composite material architecture</figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="project-section">
+      <div class="section-shell">
+
+        <div class="project-section-header">
+          <p class="eyebrow">04 / ANALYSIS</p>
+
+          <div>
+            <h2>Structural Analysis</h2>
+            <p>
+              Evaluate the fin under aerodynamic loading using
+              analytical calculations and finite element analysis.
+            </p>
+          </div>
+        </div>
+
+        <div class="project-content">
+
+          <h3>Aerodynamic Loading</h3>
+
+          <p>
+            [Explain how you used Barrowman's method to estimate
+            aerodynamic loading and establish the structural load case.]
+          </p>
+
+          <h3>Finite Element Analysis</h3>
+
+          <p>
+            [Describe your ANSYS setup, boundary conditions,
+            applied loading, and structural results.]
+          </p>
+
+          <figure class="project-figure">
+            <img
+              src="../assets/FinFEAV1 - Total Deformation.png"
+              alt="ANSYS total deformation results">
+            <figcaption>ANSYS total deformation results</figcaption>
+          </figure>
+
+          <h3>Classical Laminate Theory</h3>
+
+          <p>
+            [Explain how CLT was used to calculate ply-level stresses
+            and compare analytical predictions against ANSYS results.]
+          </p>
+
+          <figure class="project-figure">
+            <img
+              src="../assets/REPLACE-WITH-CLT-IMAGE.png"
+              alt="Composite laminate analysis">
+            <figcaption>Composite laminate analysis and validation</figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="project-section">
+      <div class="section-shell">
+
+        <div class="project-section-header">
+          <p class="eyebrow">05 / VALIDATION</p>
+
+          <div>
+            <h2>Flutter Analysis</h2>
+            <p>
+              Assess whether the fin can maintain structural stability
+              throughout the rocket's flight envelope.
+            </p>
+          </div>
+        </div>
+
+        <div class="project-content">
+
+          <p>
+            [Describe your flutter analysis, equivalent material
+            properties, and comparison between predicted flutter
+            velocity and maximum flight velocity.]
+          </p>
+
+          <div class="project-two-column">
+
+            <div class="project-stat">
+              <strong>[Insert]</strong>
+              <span>CALCULATED FLUTTER VELOCITY</span>
+            </div>
+
+            <div class="project-stat">
+              <strong>[Insert]</strong>
+              <span>MAXIMUM FLIGHT VELOCITY</span>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="project-section">
+      <div class="section-shell">
+
+        <div class="project-section-header">
+          <p class="eyebrow">06 / RESULTS</p>
+
+          <div>
+            <h2>Engineering Results & Conclusions</h2>
+            <p>
+              Summarize the analysis, design decisions, and
+              engineering conclusions.
+            </p>
+          </div>
+        </div>
+
+        <div class="project-content">
+
+          <p>
+            [Explain what the structural and analytical results
+            demonstrated, what design decisions they informed,
+            and what you would improve in future iterations.]
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell project-navigation">
+
+      <a href="../index.html#projects" class="text-link">
+        ← Back to all projects
+      </a>
+
+      <a href="test-stand.html" class="text-link">
+        Next Project: Hybrid Rocket Test Stand ↗
+      </a>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer section-shell">
+    <a href="../index.html" class="wordmark">AK<span>.</span></a>
+    <p>Mechanical Engineering · Georgia Tech</p>
+    <span class="copyright">© 2026 ALBERT KUO</span>
+  </footer>
+
+</body>
+</html>
